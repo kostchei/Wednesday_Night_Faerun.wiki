@@ -1,0 +1,146 @@
+:root {
+  --theme-color: #8B0000;
+  /* Darker Red for accents */
+  --bg-color: #FDF1DC;
+  /* Parchment */
+  --text-color: #1E1B18;
+  /* Very dark brown */
+  --header-color: #1A1F2C;
+  /* Black-blue-grey */
+  --header-font: 'Cinzel', serif;
+  --body-font: 'Roboto', sans-serif;
+  --border-color: #c9ad6a;
+}
+
+body {
+  font-family: var(--body-font);
+  color: var(--text-color);
+  background-color: #eee;
+  /* Outer background */
+}
+
+/* Main Content Area - The "Sheet" */
+/* Main Content Area - The "Sheet" */
+.content {
+  /* Ensure wrapper is transparent so background allows body to show if needed */
+  background-color: transparent;
+}
+
+.markdown-section {
+  background-color: var(--bg-color);
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  min-height: 100vh;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--header-font);
+  color: var(--header-color);
+  /* Updated to slate/dark blue grey */
+  font-weight: 700;
+  margin-top: 1.5em;
+  border-bottom: 2px solid var(--theme-color);
+  /* Updated to darker red */
+  padding-bottom: 0.3em;
+}
+
+h1 {
+  font-size: 2.5em;
+  text-align: center;
+  border-bottom: 3px solid var(--theme-color);
+}
+
+h2 {
+  font-size: 2em;
+}
+
+h3 {
+  font-size: 1.5em;
+  color: var(--header-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+a {
+  color: #AB1111;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #f7f7f7;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar-nav li {
+  margin: 0;
+}
+
+.sidebar-nav ul {
+  padding-left: 0;
+}
+
+.sidebar-nav a {
+  color: #444;
+  font-family: var(--body-font);
+}
+
+.sidebar-nav a:hover {
+  color: var(--theme-color);
+}
+
+/* Tables - Stat blocks */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  background: white;
+  border: 2px solid var(--border-color);
+}
+
+th {
+  background: #E6CEA6;
+  font-family: var(--header-font);
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+}
+
+td {
+  padding: 8px;
+  border: 1px solid var(--border-color);
+}
+
+tr:nth-child(even) {
+  background: #fdfdfd;
+}
+
+/* Blockquotes - Read Aloud / Flavor Text */
+blockquote {
+  background: #f0f0f0;
+  border-left: 5px solid var(--theme-color);
+  margin: 1.5em 10px;
+  padding: 0.5em 10px;
+  font-style: italic;
+  font-family: 'Merriweather', serif;
+  /* Or similar serif */
+}
+
+/* Code blocks */
+pre {
+  background: #2b2b2b;
+  border-radius: 4px;
+}
